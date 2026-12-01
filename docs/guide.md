@@ -53,6 +53,8 @@ The map of this demo, built with Orbit, a small design system made up for it. Ea
 2. Select this frame, then a layer in it, as the How to select note on the left says. Open Layers at the foot of the Style panel to see the frame's tree.
 3. Select a frame and press ⌥T, or click the palette button in the toolbar, to open the theme editor. In the menu beside Search, change Light to Dark: every frame redraws in Dark, and stays so after you close the editor.
 4. ⌘-click a card. It is selected whole, as an instance of components/card.html. Double-click it to select its heading, which a control sets.
+5. With Design visible, select Welcome. The composer pill reads `Welcome`. Select its Heading layer to see `Welcome / Heading`. Hover over the pill to see the page title.
+6. Send “What does this heading say?”, open Files, then click the pill in your sent message. Design opens on the Start here page with Heading selected. Remove the composer pill with × to leave the layer out of your next message.
 
 **What gets written**
 

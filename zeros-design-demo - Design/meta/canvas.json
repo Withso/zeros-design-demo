@@ -115,6 +115,15 @@
           "text": "HOW TO SELECT\n· Click a frame, or its title, to select the frame.\n· Double-click to go one level deeper under the pointer.\n· ⌘-click to select the deepest layer under the pointer. An instance is selected whole: double-click it for a layer a control sets.\n· With a layer selected, a click elsewhere selects the layer at the same depth there.\n· Escape or Shift-Enter selects the parent; Enter selects the first child.\n· Layers, at the foot of the Style panel, lists the frame's layers. Click a row to select it.\nIn the steps, \"select\" means whichever of these reaches the layer."
         },
         {
+          "id": "note_start_frame_pill",
+          "kind": "note",
+          "x": -540,
+          "y": 320,
+          "width": 380,
+          "height": 190,
+          "text": "FRAME CONTEXT IN CHAT\nSelect Welcome, then select its Heading layer. The composer pill shows Welcome / Heading. Send a question about it, open Files, and click the pill in your message to return to that layer. Use × in the composer to leave the selection out of one message."
+        },
+        {
           "id": "section_start_2",
           "kind": "section",
           "x": 0,

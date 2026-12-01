@@ -45,7 +45,7 @@ Every page has this list as a note at its top left. In the steps, "select" means
 
 | Page | What it covers |
 |---|---|
-| 1. Start here | Moving around, selecting, previewing Dark, and where each kind of edit is saved. |
+| 1. Start here | Moving around, selecting, attaching a selection to chat, jumping back from a message, previewing Dark, and where edits are saved. |
 | 2. Tokens & themes | Colour tokens in Light and Dark, text styles and the other scales. Picking and detaching tokens. |
 | 3. Component options | Ten components that use every option kind: text, choice, boolean, number, colour and easing. Also derived values, units, loops, conditions, nested components and variants. |
 | 4. Slot components | Components filled with attributes and children, and how they differ from components with options. |
