@@ -1,5 +1,7 @@
 # Orbit: a Zeros Design demo
 
+Temporary fixture: verify workspace continuation against a source branch.
+
 This repository is a Design folder for learning what the Zeros Design tab does today. It uses Orbit, a small design system made up for the demo, to show components and their options, variants, instances, slot components, states, every Style panel section, where each value comes from, style sources, the authoring checks, and checks for the Zeros problems found while building it, now fixed.
 
 Frames are plain HTML and CSS files. When you edit in the Design tab, Zeros saves the change straight into those files and commits nothing, so Changes shows exactly what each edit wrote.
