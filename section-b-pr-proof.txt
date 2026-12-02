@@ -1,1 +1,1 @@
-Native B4 PR-linked publish check.
+This distinct replacement is the second native A5 fixture revision.
