@@ -1,1 +1,0 @@
-Disposable native B5 toast verification.
