@@ -53,6 +53,8 @@ The map of this demo, built with Orbit, a small design system made up for it. Ea
 2. Select this frame, then a layer in it, as the How to select note on the left says. Open Layers at the foot of the Style panel to see the frame's tree.
 3. Select a frame and press ⌥T, or click the palette button in the toolbar, to open the theme editor. In the menu beside Search, change Light to Dark: every frame redraws in Dark, and stays so after you close the editor.
 4. ⌘-click a card. It is selected whole, as an instance of components/card.html. Double-click it to select its heading, which a control sets.
+5. With Design visible, select Welcome. The composer pill reads `Welcome`. Select its Heading layer to see `Welcome / Heading`. Hover over the pill to see the page title.
+6. Send “What does this heading say?”, open Files, then click the pill in your sent message. Design opens on the Start here page with Heading selected. Remove the composer pill with × to leave the layer out of your next message.
 
 **What gets written**
 
@@ -476,7 +478,7 @@ Section: Drawn states. `states/drawn.html` · 1100 × 780
 
 **What it shows**
 
-Drawn states, rule 2 in rules.md: a state is an attribute or a state class on the same markup, such as data-state="hover" or .is-open, so a capture or a reviewer sees it without hovering. The live frame above needs a pointer instead. Button's Drawn state option on page 3 sets data-state the same way.
+Drawn states: a state is an attribute or a state class on the same markup, such as data-state="hover" or .is-open, so a capture or a reviewer sees it without hovering. The live frame above needs a pointer instead. Button's Drawn state option on page 3 sets data-state the same way.
 
 **Try**
 
@@ -881,7 +883,7 @@ The link card below this note points at a file that is missing on purpose. It sh
 **Try**
 
 1. Click the badge on a frame's title here to list its findings, or ask in the chat: Validate every frame on the Lint showcase page. Each other frame here breaks one rule on purpose.
-2. Ask the same for page 2. Pages 1 to 9 report nothing and show no badge, because they follow the rules in rules.md.
+2. Ask the same for page 2. Pages 1 to 9 report nothing and show no badge, because they pass the authoring checks.
 3. Ask the agent to fix the Unknown classes frame, then open Changes to see its edit. Discard the change to put the demo back.
 
 **What gets written**
@@ -894,7 +896,7 @@ Section: Rules 1 and 3: classes, tokens and literal colours. `lint/tokens.html` 
 
 **What it shows**
 
-Rule 3: write tokens, not their values. Validate reports 6 warnings for this frame:
+Write tokens, not their values. Validate reports 6 warnings for this frame:
 
 - Unknown design token "--fg-strongest". (line 30)
 - Write var(--border-default) instead of the literal colour "#cdd2da" (line 11, in the frame's `<style>`)
@@ -919,7 +921,7 @@ Section: Rules 1 and 3: classes, tokens and literal colours. `lint/classes.html`
 
 **What it shows**
 
-Rule 1: one class vocabulary. A class is unknown when nothing this frame receives defines it. Validate reports 3 warnings, each at the name's first use:
+One class vocabulary. A class is unknown when nothing this frame receives defines it. Validate reports 3 warnings, each at the name's first use:
 
 - Class "card--glow" has no CSS in this frame's styles. (line 26)
 - Class "btn-primary" has no CSS in this frame's styles. (line 33)
@@ -941,7 +943,7 @@ Section: Rules 4 and 8: repeated inline styles and markup. `lint/inline-styles.h
 
 **What it shows**
 
-Rule 4: inline style is for one-off values. The check looks for the same two or more declarations on three or more layers. Validate reports:
+Inline style is for one-off values. The check looks for the same two or more declarations on three or more layers. Validate reports:
 
 - Move the inline style "background-color: var(--bg-surface); border-radius: 14px; flex: 1; padding: 16p…", repeated on 3 elements (lines 26, 27 and 28), into one class.
 
@@ -961,7 +963,7 @@ Section: Rules 4 and 8: repeated inline styles and markup. `lint/repeated-markup
 
 **What it shows**
 
-Rule 8: markup repeated three or more times becomes a component. The check compares trees of tags and classes, at least four elements and two levels deep, and ignores text and other attributes. Validate reports:
+Markup repeated three or more times becomes a component. The check compares trees of tags and classes, at least four elements and two levels deep, and ignores text and other attributes. Validate reports:
 
 - Make the `<article>` markup with class "card card--flat", repeated 3 times (lines 26, 27 and 28), one component.
 
@@ -983,7 +985,7 @@ Section: Rules 5 and 7: layer ids and captured markup. `lint/captured.html` · 1
 
 **What it shows**
 
-Rule 7: markup captured from elsewhere. data-zd-captured on a root makes three checks skip everything under it: repeated inline styles, literal colours and repeated markup. The right copy is not marked, so Validate reports 11 warnings for it, all from line 34. For example:
+Markup captured from elsewhere. data-zd-captured on a root makes three checks skip everything under it: repeated inline styles, literal colours and repeated markup. The right copy is not marked, so Validate reports 11 warnings for it, all from line 34. For example:
 
 - Make the `<div>` markup repeated 3 times (lines 34, 35 and 36), one component.
 - Write var(--success) instead of the literal colour "#147a4c" (3 places: lines 34, 35 and 36).
@@ -1005,7 +1007,7 @@ Section: Rules 5 and 7: layer ids and captured markup. `lint/layer-ids.html` · 
 
 **What it shows**
 
-Rule 5: each data-oid must be unique in its frame. It is how Zeros finds a layer again after the markup around it changes. Validate reports:
+Each data-oid must be unique in its frame. It is how Zeros finds a layer again after the markup around it changes. Validate reports:
 
 - data-oid "li-save" is duplicated in this frame. (line 27)
 

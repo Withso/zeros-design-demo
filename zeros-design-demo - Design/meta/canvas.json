@@ -115,6 +115,15 @@
           "text": "HOW TO SELECT\n· Click a frame, or its title, to select the frame.\n· Double-click to go one level deeper under the pointer.\n· ⌘-click to select the deepest layer under the pointer. An instance is selected whole: double-click it for a layer a control sets.\n· With a layer selected, a click elsewhere selects the layer at the same depth there.\n· Escape or Shift-Enter selects the parent; Enter selects the first child.\n· Layers, at the foot of the Style panel, lists the frame's layers. Click a row to select it.\nIn the steps, \"select\" means whichever of these reaches the layer."
         },
         {
+          "id": "note_start_frame_pill",
+          "kind": "note",
+          "x": -540,
+          "y": 320,
+          "width": 380,
+          "height": 190,
+          "text": "FRAME CONTEXT IN CHAT\nSelect Welcome, then select its Heading layer. The composer pill shows Welcome / Heading. Send a question about it, open Files, and click the pill in your message to return to that layer. Use × in the composer to leave the selection out of one message."
+        },
+        {
           "id": "section_start_2",
           "kind": "section",
           "x": 0,
@@ -545,7 +554,7 @@
           "y": 1040,
           "width": 380,
           "height": 290,
-          "text": "WHAT IT SHOWS\nDrawn states, rule 2 in rules.md: a state is an attribute or a state class on the same markup, such as data-state=\"hover\" or .is-open, so a capture or a reviewer sees it without hovering. The live frame above needs a pointer instead. Button's Drawn state option on page 3 sets data-state the same way.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nChanging data-state in the file is a one-attribute diff. A Style edit on one drawn copy writes that copy's style attribute; the [data-state] rules stay shared."
+          "text": "WHAT IT SHOWS\nDrawn states: a state is an attribute or a state class on the same markup, such as data-state=\"hover\" or .is-open, so a capture or a reviewer sees it without hovering. The live frame above needs a pointer instead. Button's Drawn state option on page 3 sets data-state the same way.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nChanging data-state in the file is a one-attribute diff. A Style edit on one drawn copy writes that copy's style attribute; the [data-state] rules stay shared."
         },
         {
           "id": "section_states_6",
@@ -1033,7 +1042,7 @@
           "y": 1360,
           "width": 380,
           "height": 380,
-          "text": "WHAT IT SHOWS\nRule 3: write tokens, not their values. Validate reports 6 warnings for this frame:\n· Unknown design token \"--fg-strongest\". (line 30)\n· Write var(--border-default) instead of the literal colour \"#cdd2da\" (line 11, in the frame's <style>)\n· Write var(--accent-soft) instead of \"#ebebfb\", and var(--accent) instead of \"#5151cc\" (line 40)\n· Write var(--bg-inverse) or var(--fg-strong) instead of \"rgb(22 24 29)\", and var(--bg-surface) or var(--fg-inverse) instead of \"#ffffff\" (line 41)\nWhen two tokens hold the same value, the message names both.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nChoosing a token in Fill writes var(--accent-soft) in that chip's style attribute, and its warning goes away at the next check."
+          "text": "WHAT IT SHOWS\nWrite tokens, not their values. Validate reports 6 warnings for this frame:\n· Unknown design token \"--fg-strongest\". (line 30)\n· Write var(--border-default) instead of the literal colour \"#cdd2da\" (line 11, in the frame's <style>)\n· Write var(--accent-soft) instead of \"#ebebfb\", and var(--accent) instead of \"#5151cc\" (line 40)\n· Write var(--bg-inverse) or var(--fg-strong) instead of \"rgb(22 24 29)\", and var(--bg-surface) or var(--fg-inverse) instead of \"#ffffff\" (line 41)\nWhen two tokens hold the same value, the message names both.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nChoosing a token in Fill writes var(--accent-soft) in that chip's style attribute, and its warning goes away at the next check."
         },
         {
           "id": "note_lint_7",
@@ -1042,7 +1051,7 @@
           "y": 1360,
           "width": 380,
           "height": 326,
-          "text": "WHAT IT SHOWS\nRule 1: one class vocabulary. A class is unknown when nothing this frame receives defines it. Validate reports 3 warnings, each at the name's first use:\n· Class \"card--glow\" has no CSS in this frame's styles. (line 26)\n· Class \"btn-primary\" has no CSS in this frame's styles. (line 33)\n· Class \"badge--sucess\" has no CSS in this frame's styles. (line 40)\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nThe Style panel never renames classes. The agent's fix edits the class attributes in this file, for example badge--sucess becomes badge--success."
+          "text": "WHAT IT SHOWS\nOne class vocabulary. A class is unknown when nothing this frame receives defines it. Validate reports 3 warnings, each at the name's first use:\n· Class \"card--glow\" has no CSS in this frame's styles. (line 26)\n· Class \"btn-primary\" has no CSS in this frame's styles. (line 33)\n· Class \"badge--sucess\" has no CSS in this frame's styles. (line 40)\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nThe Style panel never renames classes. The agent's fix edits the class attributes in this file, for example badge--sucess becomes badge--success."
         },
         {
           "id": "section_lint_8",
@@ -1059,7 +1068,7 @@
           "y": 2480,
           "width": 380,
           "height": 308,
-          "text": "WHAT IT SHOWS\nRule 4: inline style is for one-off values. The check looks for the same two or more declarations on three or more layers. Validate reports:\n· Move the inline style \"background-color: var(--bg-surface); border-radius: 14px; flex: 1; padding: 16p…\", repeated on 3 elements (lines 26, 27 and 28), into one class.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nA Style panel edit adds one declaration to one layer, so it never trips this check alone. The agent's fix adds a class to the frame's <style> and swaps the three style attributes for it."
+          "text": "WHAT IT SHOWS\nInline style is for one-off values. The check looks for the same two or more declarations on three or more layers. Validate reports:\n· Move the inline style \"background-color: var(--bg-surface); border-radius: 14px; flex: 1; padding: 16p…\", repeated on 3 elements (lines 26, 27 and 28), into one class.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nA Style panel edit adds one declaration to one layer, so it never trips this check alone. The agent's fix adds a class to the frame's <style> and swaps the three style attributes for it."
         },
         {
           "id": "note_lint_10",
@@ -1068,7 +1077,7 @@
           "y": 2480,
           "width": 380,
           "height": 326,
-          "text": "WHAT IT SHOWS\nRule 8: markup repeated three or more times becomes a component. The check compares trees of tags and classes, at least four elements and two levels deep, and ignores text and other attributes. Validate reports:\n· Make the <article> markup with class \"card card--flat\", repeated 3 times (lines 26, 27 and 28), one component.\nThe three cards on the right are <zd-card> instances, so they do not count.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nThe agent's fix replaces each copy with one <zd-card> tag, reusing components/card.html, or adds a new components file."
+          "text": "WHAT IT SHOWS\nMarkup repeated three or more times becomes a component. The check compares trees of tags and classes, at least four elements and two levels deep, and ignores text and other attributes. Validate reports:\n· Make the <article> markup with class \"card card--flat\", repeated 3 times (lines 26, 27 and 28), one component.\nThe three cards on the right are <zd-card> instances, so they do not count.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nThe agent's fix replaces each copy with one <zd-card> tag, reusing components/card.html, or adds a new components file."
         },
         {
           "id": "section_lint_11",
@@ -1085,7 +1094,7 @@
           "y": 3600,
           "width": 380,
           "height": 380,
-          "text": "WHAT IT SHOWS\nRule 7: markup captured from elsewhere. data-zd-captured on a root makes three checks skip everything under it: repeated inline styles, literal colours and repeated markup. The right copy is not marked, so Validate reports 11 warnings for it, all from line 34. For example:\n· Make the <div> markup repeated 3 times (lines 34, 35 and 36), one component.\n· Write var(--success) instead of the literal colour \"#147a4c\" (3 places: lines 34, 35 and 36).\n· Move the inline style \"display: flex; gap: 4px\", repeated on 3 elements (lines 34, 35 and 36), into one class.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nNothing: the attribute is the whole fix. Mark only markup that really came from elsewhere."
+          "text": "WHAT IT SHOWS\nMarkup captured from elsewhere. data-zd-captured on a root makes three checks skip everything under it: repeated inline styles, literal colours and repeated markup. The right copy is not marked, so Validate reports 11 warnings for it, all from line 34. For example:\n· Make the <div> markup repeated 3 times (lines 34, 35 and 36), one component.\n· Write var(--success) instead of the literal colour \"#147a4c\" (3 places: lines 34, 35 and 36).\n· Move the inline style \"display: flex; gap: 4px\", repeated on 3 elements (lines 34, 35 and 36), into one class.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nNothing: the attribute is the whole fix. Mark only markup that really came from elsewhere."
         },
         {
           "id": "note_lint_13",
@@ -1094,7 +1103,7 @@
           "y": 3600,
           "width": 380,
           "height": 416,
-          "text": "WHAT IT SHOWS\nRule 5: each data-oid must be unique in its frame. It is how Zeros finds a layer again after the markup around it changes. Validate reports:\n· data-oid \"li-save\" is duplicated in this frame. (line 27)\nWhen Zeros draws the frame, it gives the second copy a generated id, so each copy can be selected. Unlike every other frame in this demo, most layers here have no data-oid, on purpose.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nA Style edit writes a data-oid only on the layer you edit, if it has none. Edit Save a copy and its generated id replaces li-save there, so Validate no longer reports the duplicate; Discard the file to bring it back.\nThe fix by hand is one attribute: give one copy a new data-oid in Files."
+          "text": "WHAT IT SHOWS\nEach data-oid must be unique in its frame. It is how Zeros finds a layer again after the markup around it changes. Validate reports:\n· data-oid \"li-save\" is duplicated in this frame. (line 27)\nWhen Zeros draws the frame, it gives the second copy a generated id, so each copy can be selected. Unlike every other frame in this demo, most layers here have no data-oid, on purpose.\n\nTRY\nFollow the steps in the frame.\n\nWHAT GETS WRITTEN\nA Style edit writes a data-oid only on the layer you edit, if it has none. Edit Save a copy and its generated id replaces li-save there, so Validate no longer reports the duplicate; Discard the file to bring it back.\nThe fix by hand is one attribute: give one copy a new data-oid in Files."
         },
         {
           "id": "section_lint_14",
